@@ -81,5 +81,12 @@ Enterprise Business Intelligence and Decision Support Platform using SQL Server,
 - نمایش توانمندی‌های فنی و تحلیلی در طراحی و پیاده‌سازی راهکارهای BI
 
 ---
+---
+
+## پیش‌نمایش داشبورد Power BI
+
+### تحلیل فروش و برند محصولات
+
+![Product & Brand Analysis](04-PowerBI/Screenshots/Product-Brand-Analysis.png)
 
 **توسعه و پیاده‌سازی:** پروژه نمونه‌کار تخصصی هوش تجاری
