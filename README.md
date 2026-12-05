@@ -92,4 +92,6 @@ https://github.com/msoleimani5-design/Distribution-Intelligence-BI/blob/main/01-
 
 https://github.com/msoleimani5-design/Distribution-Intelligence-BI/blob/main/01-Architecture/02-SQL/03-SSIS/04-PowerBI/Screenshots/Sales-Trend-Analysis.png
 
+https://github.com/msoleimani5-design/Distribution-Intelligence-BI/blob/main/01-Architecture/02-SQL/03-SSIS/04-PowerBI/Screenshots/Product%20Profitability%20Analysis.PNG
+
 **توسعه و پیاده‌سازی:** پروژه نمونه‌کار تخصصی هوش تجاری
