@@ -127,3 +127,38 @@ SWITCH(
 
 ### نکته تحلیلی
 پیشنهادهای این Measure جهت بررسی مدیریتی هستند و به‌تنهایی علت رشد یا کاهش فروش را اثبات نمی‌کنند.
+
+@@@ پیدا کردن اختلاف اعشار بین دو نوع نحوه ی محاسبه 
+Debug Sales Difference = 
+VAR CurrentMonth =
+    SELECTEDVALUE(DimDate[PersianMonthNo])
+VAR CurrentYear =
+    SELECTEDVALUE(DimDate[PersianYearInt])
+VAR CurrentSales =
+    [Total Sales]
+VAR MonthlySalesTable =
+    CALCULATETABLE(
+        ADDCOLUMNS(
+            ALL(
+                DimDate[PersianMonthNo],
+                DimDate[PersianMonthName]
+            ),
+            "@MonthlySales", [Total Sales]
+        ),
+        REMOVEFILTERS(DimDate),
+        DimDate[PersianYearInt] = CurrentYear
+    )
+VAR SalesFromTable =
+    MAXX(
+        FILTER(
+            MonthlySalesTable,
+            DimDate[PersianMonthNo] = CurrentMonth
+        ),
+        [@MonthlySales]
+    )
+RETURN
+    FORMAT(CurrentSales, "0.0000000000")
+        & " | "
+        & FORMAT(SalesFromTable, "0.0000000000")
+        & " | اختلاف: "
+        & FORMAT(CurrentSales - SalesFromTable, "0.0000000000")
