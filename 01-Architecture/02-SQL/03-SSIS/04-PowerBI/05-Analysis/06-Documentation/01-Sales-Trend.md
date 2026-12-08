@@ -135,7 +135,7 @@ SWITCH(
 ### کد DAX
 
 
- 
+ ```dax
 Debug Sales Difference = 
 VAR CurrentMonth =
     SELECTEDVALUE(DimDate[PersianMonthNo])
@@ -172,7 +172,7 @@ RETURN
 ---------------------------------
 ### محاسبه رتبه بندی ماه ها در tooltip ---دلایلی که از کد داخل sales trend استفاده نکردیم اینه که کد IsInScope کنترل میکرد که نام/کد ماه حتما جزو فیلترهای ویژوال باشد درنتیجه وقتی در  too;tip  از آن استفاده کردیم چون نام/کد ماه را از کاربر میگیرد نتیجه را خالی بر می گرداند.حالا میتوانیم با حذف  ISINScope , round(total price) رتبه بندی را انجام دهیم. یه نمونه دیگر همراه با جدول مجازی نوشته شده است که کد آن در زیر قرار میگیرد
 ### کد DAX
-
+```dax
 Monthly Sales Rank Tooltip = 
 VAR CurrentYear =
     SELECTEDVALUE(DimDate[PersianYearInt])
