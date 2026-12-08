@@ -1,3 +1,4 @@
+#سیستم تصمیم‌یار مدیریتی برای شرکت‌های پخش
 <img width="1363" height="570" alt="image" src="https://github.com/user-attachments/assets/ccab661b-2c61-4c20-8b6c-a003d1a52aae" />
 
 
