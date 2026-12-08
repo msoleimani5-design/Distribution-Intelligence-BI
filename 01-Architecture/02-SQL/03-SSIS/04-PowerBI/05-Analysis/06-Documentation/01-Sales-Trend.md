@@ -1,3 +1,6 @@
+<img width="1366" height="573" alt="image" src="https://github.com/user-attachments/assets/5e063f85-f8bb-4fe6-aa8c-884dc246fbc5" />
+
+
 tooltip document:
 
 # مستندات DAX – تحلیل روند فروش (Sales Trend)
