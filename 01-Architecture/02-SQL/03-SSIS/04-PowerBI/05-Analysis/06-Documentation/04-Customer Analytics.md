@@ -1,4 +1,4 @@
-
+https://github.com/msoleimani5-design/Distribution-Intelligence-BI/blob/main/01-Architecture/02-SQL/03-SSIS/04-PowerBI/Screenshots/Customer%20Performance%20Analysis.PNG
 
 صفحه چهارم : تحلیل مشتریان  Customer Analytics
 هدف : 1- شناخت مشتریان و بخش بندی مشتریان : چه تعداد مشتری فعال داریم ؟ چه سهمی از فروش شرکت دارند؟؟
