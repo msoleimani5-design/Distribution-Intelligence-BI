@@ -86,6 +86,7 @@ Enterprise Business Intelligence and Decision Support Platform using SQL Server,
 ## پیش‌نمایش داشبورد Power BI
 
 ### تحلیل فروش و برند محصولات
+https://github.com/msoleimani5-design/Distribution-Intelligence-BI/blob/main/01-Architecture/02-SQL/03-SSIS/04-PowerBI/Screenshots/Customer%20Performance%20Analysis.PNG
 
 ![Product & Brand Analysis](04-PowerBI/Screenshots/Product-Brand-Analysis.png)
 https://github.com/msoleimani5-design/Distribution-Intelligence-BI/blob/main/01-Architecture/02-SQL/03-SSIS/04-PowerBI/Screenshots/Product-Brand-Analysis.png
