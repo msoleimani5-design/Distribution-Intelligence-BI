@@ -85,7 +85,9 @@ Enterprise Business Intelligence and Decision Support Platform using SQL Server,
 
 ## پیش‌نمایش داشبورد Power BI
 
-### تحلیل فروش و برند محصولات
+### تحلیل فروش و برند محصولات، مشتریان
+01-Architecture/02-SQL/03-SSIS/04-PowerBI/Screenshots/RFM_Customer Segmentation.PNG
+
 01-Architecture/02-SQL/03-SSIS/04-PowerBI/Screenshots/Customer Performance Analysis_Complete.PNG
 
 https://github.com/msoleimani5-design/Distribution-Intelligence-BI/blob/main/01-Architecture/02-SQL/03-SSIS/04-PowerBI/Screenshots/Customer%20Performance%20Analysis.PNG
